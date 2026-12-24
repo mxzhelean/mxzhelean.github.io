@@ -1,0 +1,32 @@
+cv:
+  name: YOUR_FIRST_NAME YOUR_LAST_NAME
+  headline: "[EXAMPLE] MSc student in Data Science"
+  email: you@example.com
+  location: City, Country
+
+  sections:
+    Education:
+      - institution: "[EXAMPLE] Your University"
+        location: City, Country
+        area: Data Science
+        studyType: MSc
+        degree: MSc
+        start_date: 2025-09
+        end_date: 2027-06
+        highlights:
+          - "Thesis: your thesis title"
+
+    Experience:
+      - company: "[EXAMPLE] Your Lab or Company"
+        position: Research Assistant
+        location: City, Country
+        start_date: 2026-01
+        end_date: present
+        highlights:
+          - What you did, with which method, and the measured result
+
+    Projects:
+      - name: "[EXAMPLE] Your Project"
+        start_date: 2026-01
+        end_date: 2026-05
+        summary: One sentence on the question and the outcome.
