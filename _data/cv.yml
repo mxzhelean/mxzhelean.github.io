@@ -1,32 +1,129 @@
+# Edit here: updates both the CV page and the PDF.
 cv:
-  name: YOUR_FIRST_NAME YOUR_LAST_NAME
-  headline: "[EXAMPLE] MSc student in Data Science"
-  email: you@example.com
-  location: City, Country
-
+  name: Mengxi (Elean) Zhong
+  headline: Evaluation and governance of generative AI systems
+  email: mengxizh@bu.edu
+  location: Boston, MA
+  website: https://mxzhelean.github.io
   sections:
+    Research Profile:
+    - label: Interests
+      details: 'Evaluation and governance of generative AI systems: how general quality criteria are specialized for particular domains, and how they can be derived and validated against model behavior and expert judgment.'
+    - label: Approach
+      details: Empirical measurement, human evaluation, and behavioral and mechanistic analysis of language models.
+    - label: Background
+      details: More than eight years in network operations and data science, building forecasting models and scaling analytical tools into production.
     Education:
-      - institution: "[EXAMPLE] Your University"
-        location: City, Country
-        area: Data Science
-        studyType: MSc
-        degree: MSc
-        start_date: 2025-09
-        end_date: 2027-06
-        highlights:
-          - "Thesis: your thesis title"
-
+    - institution: Boston University, Faculty of Computing & Data Sciences
+      area: M.S. in Data Science
+      location: Boston, MA
+      date: Jan 2027 (expected)
+      highlights:
+      - 'GPA: 3.87/4.00'
+    - institution: Boston University
+      area: Master's degree in Economic Policy
+      location: Boston, MA
+      date: May 2016
+      highlights:
+      - 'GPA: 3.73/4.00'
+    - institution: University of International Business and Economics
+      area: Bachelor's degree in Public Administration and Finance
+      location: Beijing, China
+      date: Jun 2012
+      highlights:
+      - 'GPA: 3.53/4.00'
+    Certification:
+    - label: CFA
+      details: Level I passed
     Experience:
-      - company: "[EXAMPLE] Your Lab or Company"
-        position: Research Assistant
-        location: City, Country
-        start_date: 2026-01
-        end_date: present
-        highlights:
-          - What you did, with which method, and the measured result
-
-    Projects:
-      - name: "[EXAMPLE] Your Project"
-        start_date: 2026-01
-        end_date: 2026-05
-        summary: One sentence on the question and the outcome.
+    - company: Boston University, Faculty of Computing & Data Sciences
+      position: Master's Thesis Researcher
+      location: Boston, MA
+      date: Mar 2026 – Dec 2026
+      highlights:
+      - 'Title: *A Task-Anchored Audit of Epistemic Enclosure in Higher Education LLMs*. Advisor: Allison McDonald. Defended December 18, 2026.'
+      - 'Designed a two-tier audit of 300 responses from three commercial LLMs on two graduate teaching assistant tasks: task-specific quality gating (Tier 1) and collective diversity of content (Tier 2).'
+      - Validated an LLM-as-judge instrument against blind human coding of a stratified subsample (n = 72), and reported where the judge diverged, treating its counts as conservative bounds.
+      - 'Found that individual quality and distributional breadth did not move together: the model with the strongest project-scoping quality had the lowest lexical diversity, and structural or marginalized-stakeholder perspectives appeared in 7.34% of automatically coded proposals.'
+      - Applied small-sample and clustered inference (confidence intervals, response-level resampling) to report uncertainty and delimit the claims the data support.
+    - company: Boston University, Faculty of Computing & Data Sciences
+      position: 'Independent Study: Cross-Task Homogeneity in LLMs'
+      location: Boston, MA
+      date: Fall 2026
+      highlights:
+      - 'Advisor: Naomi Saphra.'
+      - Built a controlled, closed-ended graph-reasoning testbed (3 lexical regimes × 2 token-length buckets × 2 reasoning tasks) to test whether positional routing habits carry across tasks.
+      - Showed that near-uniform aggregate choice frequencies masked systematic positional preferences, and introduced an edge-level measure (Hop-Rank) that exposed them; preferences varied with task and with lexical semantics.
+      - Ran head-level attribution and ablation against random-control heads on open-weight Qwen2.5 models (3B, 7B, 14B), with a zero-overlap validation split on 7B and 14B, to locate attention heads supporting the model's chosen path (preliminary; one model family).
+      - Wrote a 13-page technical report documenting design decisions, failed hypotheses, and limitations.
+    - company: Boston University
+      position: Research Assistant and Project Coordinator, Colombian Extraditions to the U.S. Corpus Project
+      location: Boston, MA
+      date: Sep 2025 – Aug 2026
+      highlights:
+      - Core Contributor and Project Coordinator, DS701 Team Project (Sep 2025 – Dec 2025); Research Assistant, Center for Innovation in Social Science (Jul 2026 – Aug 2026).
+      - Led the page preprocessing module of a pipeline that converted 562 Colombian government PDFs into structured text for corpus analysis, and coordinated weekly presentations for a five-person team.
+      - Developed and maintained core preprocessing scripts supporting PDF inspection, page segmentation, keyword-based extraction, and audit-friendly batch processing across heterogeneous legal documents.
+      - Produced demonstration notebooks for debugging, manual calibration, and workflow validation, supporting transparent evaluation of preprocessing choices.
+      - Authored technical runbooks and module documentation to support reproducibility, onboarding, and future reuse of the pipeline.
+    - company: Boston University, Faculty of Computing & Data Sciences
+      position: Graduate Assistant
+      location: Boston, MA
+      date: Feb 2026 – May 2026
+      highlights:
+      - Held weekly office hours and mentored students.
+      - Reviewed master's application materials for compliance with program requirements.
+      - Helped the Faculty organize semester events, including welcome parties with up to 100–200 attendees.
+    - company: Edgio, Inc.
+      position: Senior Data Scientist, Performance, Trials & Operability
+      location: Massachusetts, USA
+      date: Apr 2022 – May 2025
+      highlights:
+      - Analyzed representative samples drawn from petabyte-scale network traffic pools to monitor service performance, investigate operational patterns, and support technical and business reporting.
+      - Developed statistical and predictive analyses of traffic and performance data for network operations.
+      - Evaluated analytical tools in sandbox settings and supported their productionization at network scale.
+      - Built data workflows that transformed high-volume edge logs into structured inputs for monitoring and analysis.
+      - Worked with network and sales engineers to pull customer network-performance data used to set the following year's tiered-billing contracts, and contributed to the performance lab's annual review of the U.S. billing system (backbone cost and efficiency).
+    - company: Limelight Networks
+      position: Lead, Technical Operations
+      location: Massachusetts, USA
+      date: Mar 2020 – Mar 2022
+      highlights:
+      - Translated operational and business questions into analytical requirements and coordinated solution development across leadership, architecture, and technical teams.
+      - Led iterative development of analytical solutions by defining scope, milestones, and deliverables.
+      - Communicated analytical workflows and findings to cross-functional teams through presentations and training.
+    - company: Limelight Networks
+      position: Operation Analyst, Network Operation
+      location: Massachusetts, USA
+      date: Oct 2016 – Feb 2020
+      highlights:
+      - Built ETL workflows for structured and unstructured network data, supporting recurring operational analysis.
+      - Forecasted traffic and performance using feature engineering, SARIMA, and seq2seq models.
+    - company: Boston University, Department of Economics
+      position: Research Assistant, Network Patterns and Uber's Impact on Local Taxi Markets
+      location: Boston, MA
+      date: Jan 2016 – Apr 2016
+      highlights:
+      - Automated the collection and exploratory analysis of 50 GB of transaction data using Python and MySQL, reducing a recurring workflow from approximately one day to one hour.
+      - Integrated geocoded records with regional boundaries to examine changes in local market structure.
+      - Built a research database, assessed missing values and outliers, and estimated hourly market size and Uber's share of the New York City taxi market.
+    - company: Great Wall Enterprise Institute
+      position: Consultant
+      location: Beijing, China
+      date: 2011 – 2014
+      highlights:
+      - Designed surveys and analyzed responses from approximately 1,000 firms for studies of public services and industry development.
+      - Developed an evaluation index system using data from more than 10,000 Beijing technology firms; firms in the top 10% of the resulting shortlist received financing subsidies.
+      - Applied multivariate regression and scenario analysis to examine patterns of enterprise growth.
+      - Prepared analytical reports combining firm-level data, regional case studies, and policy research, and mentored five interns.
+    Technical Skills:
+    - label: Statistical and ML Methods
+      details: Time series forecasting, regression, statistical testing, clustering, human evaluation design, LLM-as-judge validation, clustered inference, mechanistic analysis of open-weight LLMs (attribution, ablation)
+    - label: Programming
+      details: Python, R, SQL, JavaScript, Linux shell scripting, LaTeX
+    - label: Data Systems
+      details: ETL and ELT, batch and stream processing, Apache Spark (PySpark, Structured Streaming), Apache Kafka, Apache NiFi, PostgreSQL, MySQL, Redis
+    - label: Tools
+      details: GitHub, JupyterLab, Apache Airflow, Kubernetes, OpenShift, Grafana with Slack alerting, Tableau, Plotly, JIRA, MS Office Suite
+    - label: Languages
+      details: Chinese (native), English (professional proficiency)

@@ -1,8 +1,6 @@
-# Fill this in, then set "nav: true" in _pages/repositories.md
 github_users:
-  - your-username
+  - mxzhelean
 
 repo_description_lines_max: 2
 
-github_repos:
-  - your-username/your-repo
+github_repos: []

@@ -1,8 +1,0 @@
----
-layout: post
-date: 2026-12-23 10:00:00-0500
-inline: true
-related_posts: false
----
-
-This website is online.

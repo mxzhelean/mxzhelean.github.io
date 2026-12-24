@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research and data science projects.
+description: LLM evaluation, model behavior, and applied data work.
 nav: true
 nav_order: 2
-display_categories: [research, applications]
+display_categories: [evaluation, interpretability, applied]
 horizontal: false
 ---
 

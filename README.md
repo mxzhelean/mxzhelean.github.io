@@ -43,7 +43,8 @@
 
 1. 先在本地运行好并保存，网站显示的是已保存的输出，不会重新运行。
 2. 放进 `assets/jupyter/`。
-3. 复制 `_posts/2026-12-23-ridge-notebook.md`，把里面两处 `ridge.ipynb` 换成你的文件名。
+3. 把 `docs/templates/notebook-post.md` 复制成 `_posts/年-月-日-标题.md`，把里面两处 `ridge.ipynb` 换成你的文件名，标题和日期也要改。
+4. 第一次发博客时，把 `_pages/blog.md` 的 `nav` 改成 `true`。
 
 ## 公开前检查
 

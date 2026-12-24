@@ -1,4 +1,5 @@
-# Links co-author names on the publications page. Key = last name in lowercase.
-"coauthor":
-  - firstname: ["Casey", "C."]
-    url: https://example.com
+# Links co-author names on the publications page. Key = last name in lowercase. Example:
+# "smith":
+#   - firstname: ["Jane", "J."]
+#     url: https://...
+{}
