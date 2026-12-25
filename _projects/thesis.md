@@ -4,8 +4,11 @@ title: "Auditing LLMs on teaching assistant tasks"
 description: "Master's thesis: good individual answers can hide a narrow range of ideas"
 importance: 1
 category: evaluation
+github: https://github.com/mxzhelean/MSDS-Thesis-Project
 related_publications: false
 ---
+
+[<i class="fa-brands fa-github"></i> Code on GitHub](https://github.com/mxzhelean/MSDS-Thesis-Project)
 
 **Master's thesis, Boston University, 2026. Advisor: Allison McDonald.**
 
