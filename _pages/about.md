@@ -26,9 +26,10 @@ I am a master's student in Data Science at Boston University's Faculty of Comput
 
 My work so far follows three questions:
 
-- **How does quality vary across tasks and models?** My [master's thesis](/projects/thesis/), advised by Allison McDonald, audits 300 responses from three commercial LLMs on two graduate teaching assistant tasks. Models that scored well on individual quality did not necessarily offer a wider range of ideas.
-- **What drives the behavior we observe?** In an [independent study](/projects/hop-rank/) with Naomi Saphra, I use controlled graph-reasoning tasks to find positional preferences that aggregate statistics hide, and look for the attention heads behind them.
-- **Whose judgment defines quality?** I validate automated judges against blind human coding and report where they diverge. I want such tools to calibrate expert judgment, not replace it.
+1. **How does quality vary across tasks and models?** My [master's thesis](/projects/thesis/), advised by Allison McDonald, audits 300 responses from three commercial LLMs on two graduate teaching assistant tasks. Models that scored well on individual quality did not necessarily offer a wider range of ideas.
+2. **What drives the behavior we observe?** In an [independent study](/projects/hop-rank/) with Naomi Saphra, I use controlled graph-reasoning tasks to find positional preferences that aggregate statistics hide, and look for the attention heads behind them.
+3. **Whose judgment defines quality?** I validate automated judges against blind human coding and report where they diverge. I want such tools to calibrate expert judgment, not replace it.
+{: .number-boxes}
 
 Before returning to BU, I spent more than eight years in network operations and data science at Limelight Networks and Edgio, building forecasting models and moving analytical tools into production.
 
